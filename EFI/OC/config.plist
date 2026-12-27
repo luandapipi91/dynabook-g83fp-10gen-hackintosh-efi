@@ -1363,14 +1363,20 @@
 	<key>UEFI</key>
 	<dict>
 		<key>APFS</key>
-		<array>
-			<string>EnableJumpstart</string>
-			<string>GlobalConnect</string>
-			<string>HideVerbose</string>
-			<string>JumpstartHotPlug</string>
-			<string>MinDate</string>
-			<string>MinVersion</string>
-		</array>
+		<dict>
+			<key>EnableJumpstart</key>
+			<true/>
+			<key>GlobalConnect</key>
+			<false/>
+			<key>HideVerbose</key>
+			<true/>
+			<key>JumpstartHotPlug</key>
+			<true/>
+			<key>MinDate</key>
+			<integer>0</integer>
+			<key>MinVersion</key>
+			<integer>0</integer>
+		</dict>
 		<key>AppleInput</key>
 		<dict>
 			<key>AppleEvent</key>
