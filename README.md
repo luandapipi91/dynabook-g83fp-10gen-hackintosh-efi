@@ -2,8 +2,6 @@
 
 东芝 dynabook G83/FP（Portege X30L-G，10 代 Comet Lake-U）黑苹果 EFI，macOS Sonoma 14.8.x，基于 **OpenCore 1.0.8 RELEASE**。
 
-> 同机壳的 11 代（Tiger Lake + Iris Xe）方案请看 [xiananliu/g83-11gen-hackintosh-tahoe-efi](https://github.com/xiananliu/g83-11gen-hackintosh-tahoe-efi)。本 EFI 的 ACPI（SSDT-XOSI / GPI0 / GPRW / EC-USBX）和启动界面图标沿用该项目，核显部分因 UHD 620 与 Iris Xe 完全不同而自成一套。
-
 ## 1. 最低系统要求
 
 | 项目 | 版本 / 说明 |
@@ -151,8 +149,6 @@ keepsyms=1 debug=0x100 alcverbs=1 alcdelay=1000 -igfxblt -igfxbls igfxonln=1 igf
 | ForbiddenItlwm | 0.7.0-beta.4 (Sonoma) | [retropineaple/ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm) |
 | HfsPlus | — | OpenCore 包内 |
 | GenSMBIOS | — | [corpnewt/GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) |
-
-参考项目：[xiananliu/g83-11gen-hackintosh-tahoe-efi](https://github.com/xiananliu/g83-11gen-hackintosh-tahoe-efi)（同机壳 11 代，GoldenGate 图标与 ACPI 来源）；MizhiDR/Dynabook-G83FP-Hackintosh（配置起源）。
 
 本仓库许可见 [LICENSE](LICENSE)（BSD-3-Clause）；仓库内 OpenCore / kext / 驱动等二进制组件版权与许可仍归各自上游。
 
